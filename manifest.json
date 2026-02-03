@@ -1,0 +1,8 @@
+{
+  "name": "SME Agadir Stock",
+  "short_name": "SME Stock",
+  "theme_color": "#1e3a8a",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "start_url": "index.html"
+}
